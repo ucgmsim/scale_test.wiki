@@ -6,19 +6,24 @@ is the total number of time steps in the simulation.
 
 
 The compute, $C$, required for a simulation of $N_{updates}$ cell updates is given by
-$$ C = \frac{N_{updates}}{(T \times 10^9)} $$
 
+```math
+C = \frac{N_{updates}}{(T \times 10^9)} 
+```
 where $C$ is in core-hours, and $T$ is the throughput value from the
 table below in Giga cell-updates / core-hour.
 
 Assuming ideal scaling, the required wall-clock time, $t_w$, in hours, is given by 
-$$ t_w = \frac{C}{n_{core}} $$
+
+```math
+t_w = \frac{C}{n_{core}}
+```
 
 where $n_{core}$ is the number of processor cores.
 
 Measured throughputs and scaling efficiencies of several HPCs are shown in the following table
 
-| HPC                     | Throughput, $T$ <br> (Giga cell-updates / core-hour) | Scaling <br> efficiency  (%) |
+| HPC (binary build)      | Throughput, $T$ <br> (Giga cell-updates / core-hour) | Scaling <br> efficiency  (%) |
 |---                      |---                                                   |---                           |
 | Cascade (znver4)        | 3.5                                                  | 99                           |
 | Mahuika Genoa (znver4)  | 3.0                                                  | 96                           |
