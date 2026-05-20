@@ -24,7 +24,7 @@ Measured throughputs and scaling efficiencies of several HPCs are shown in the f
 | Mahuika Genoa (znver4)  | 3.0                                                  | 96                           |
 | Mahuika Genoa (znver3)  | 2.8                                                  | 90\*                         |
 | Mahuika Milan (znver3)  | 1.6                                                  | 90\*                         |
-| RCH (znver3)            | 1.2                                                  | 90                           |
+| RCH (znver3)            | 1.4                                                  | 90                           |
 
 \* Estimated as the largest efficiency drop that could be hidden by the inter-run variability.
 
