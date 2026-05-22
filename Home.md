@@ -1,5 +1,14 @@
 # SW4 cross-HPC scaling-test results
 
+## Strong and weak scaling
+
+SW4 parallelisation has not yet plateaued at the tested core/node counts for either strong or weak scaling. The observed super-scaling at some points is not completely understood, but may just be due to random run-to-run variation. In practice, four nodes is the maximum configuration size that can be reliably scheduled from the Mahuika queue, but the Cascade investigation will be extended to higher node counts to identify where scaling eventually plateaus.
+
+<p align="center">
+  <img src="images/sw4_strong_speedup.png" alt="SW4 strong-scaling speedup vs core count." width="49%" />
+  <img src="images/sw4_weak_efficiency.png" alt="SW4 weak-scaling efficiency vs node count." width="49%" />
+</p>
+
 ## Measured throughputs and scaling efficiency
 
 | HPC (binary build)      | Throughput, $T$ <br> (Giga cell-updates / core-hour) | Scaling <br> efficiency  (%) |
@@ -20,13 +29,15 @@ investigations (see the lower panel of the figure below). The cause isn't fully 
 but likely relates to the interplay of its processor architecture and
 memory system.
 
-![SW4 per-core throughput across the tested HPCs. Upper panel: weak-scaling throughput vs node count. Lower panel: weak/strong throughput ratio.](images/sw4_throughput.png)
+<p align="center">
+  <img src="images/sw4_throughput.png" alt="SW4 per-core throughput across the tested HPCs. Upper panel: weak-scaling throughput vs node count. Lower panel: weak/strong throughput ratio." width="49%" />
+</p>
 
 ## Memory
 
 The memory required for a simulation domain of $N$ grid cells can be estimated with the empirical model
 
-$M \approx 270 + 510 \times 10^9 N$
+$M \approx 270 + 510 \times 10^{-6} N$
 
 where $M$ is the memory in MB.
 
